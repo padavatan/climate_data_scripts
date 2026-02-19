@@ -5,8 +5,41 @@
 **Repository Name**: climate_data_scripts
 **Purpose**: Scripts and tools for processing, analyzing, and visualizing climate data
 **Remote**: padavatan/climate_data_scripts
+**Current Status**: 🚀 **New Repository** - Currently being initialized
 
 This document provides comprehensive guidance for AI assistants working on this codebase, including structure, conventions, and development workflows.
+
+---
+
+## Current Repository State
+
+**As of 2025-12-06**, this is a **new repository** with minimal structure:
+
+```
+climate_data_scripts/
+├── .git/              # Git repository
+└── CLAUDE.md          # This file
+```
+
+**What exists:**
+- Git repository initialized
+- This guidance document (CLAUDE.md)
+- Feature branch: `claude/claude-md-miubixh63t3b1paf-01DYJU6gG41wuTXC1tR2aSEy`
+
+**What needs to be created:**
+- All directories and modules described below
+- Initial Python package structure
+- Configuration files
+- Documentation
+- Test framework
+
+**Next Steps for Initial Setup:**
+1. Create basic directory structure
+2. Add .gitignore file
+3. Create requirements.txt
+4. Set up src/ package structure
+5. Add README.md
+6. Create initial test structure
 
 ---
 
@@ -25,7 +58,9 @@ This document provides comprehensive guidance for AI assistants working on this 
 
 ## Codebase Structure
 
-### Expected Directory Layout
+### Target Directory Layout
+
+**Note:** This is the intended structure for this repository. See [Current Repository State](#current-repository-state) for what currently exists.
 
 ```
 climate_data_scripts/
@@ -341,12 +376,22 @@ plt.savefig('output/temperature_timeseries.png', dpi=300, bbox_inches='tight')
 
 ## AI Assistant Guidelines
 
+### Before Starting Any Task
+
+**⚠️ CRITICAL:** Always check the [Current Repository State](#current-repository-state) section first!
+
+1. **Verify what actually exists** vs. what's documented as target structure
+2. **Check recent commits** to understand recent changes
+3. **Review the changelog** to see latest updates
+4. **Understand the context** - is this a new repo or established codebase?
+
 ### When Working on This Codebase
 
 1. **Always read before modifying**
    - Never propose changes to unread code
    - Understand existing patterns before adding new code
    - Check for existing utilities before creating new ones
+   - Verify files exist before attempting to modify them
 
 2. **Follow existing patterns**
    - Match the code style of surrounding code
@@ -475,9 +520,16 @@ python scripts/analysis/analyze_trends.py
 
 This section tracks major updates to the codebase structure and conventions.
 
-### 2025-12-06
+### 2025-12-06 (Update)
+- Analyzed actual repository state
+- Added "Current Repository State" section
+- Clarified that documented structure is **target** structure
+- Identified repository as newly initialized with minimal content
+- Listed next steps for initial setup
+
+### 2025-12-06 (Initial)
 - Initial CLAUDE.md creation
-- Established directory structure
+- Established target directory structure
 - Defined code conventions
 - Added AI assistant guidelines
 
@@ -492,6 +544,13 @@ This section tracks major updates to the codebase structure and conventions.
 
 ---
 
-**Last Updated**: 2025-12-06
+**Last Updated**: 2025-12-06 (Analyzed and updated to reflect actual repository state)
 **Maintained By**: AI Assistants working on this repository
 **Questions?**: Refer to this guide first, then consult project documentation
+
+**Maintenance Note**: This document should be updated whenever:
+- Directory structure changes
+- New conventions are established
+- Major dependencies are added
+- Development workflow changes
+- Repository reaches new milestones (e.g., first release, major refactoring)
