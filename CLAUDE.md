@@ -23,9 +23,22 @@ This document provides comprehensive guidance for AI assistants working on this 
 
 ---
 
+## Current Implementation Status
+
+> **As of 2026-03-08**, this repository is in its **foundation stage**. The conventions and
+> structure below describe the intended design. The files currently committed are:
+>
+> - `README.md` — one-line project description
+> - `CLAUDE.md` — this AI assistant guide
+>
+> No source code, tests, configs, or data directories exist yet. All implementation work
+> should follow the conventions documented here.
+
+---
+
 ## Codebase Structure
 
-### Expected Directory Layout
+### Intended Directory Layout
 
 ```
 climate_data_scripts/
@@ -70,10 +83,12 @@ climate_data_scripts/
 
 ### Branch Strategy
 
-- **Main branch**: `main` (or `master`) - stable, production-ready code
-- **Feature branches**: `claude/claude-md-<session-id>` for AI-assisted development
+- **Main branch**: `master` - stable, production-ready code
+- **Feature branches**: `claude/claude-md-<task-id>-<session-id>` for AI-assisted development
+  - Example: `claude/claude-md-mmi4hvaa0db4tky9-dkLFb`
+  - Branch name must start with `claude/` and end with the matching session ID
 - Always develop on the designated feature branch
-- Never commit directly to main without review
+- Never commit directly to master without review
 
 ### Git Workflow
 
@@ -475,6 +490,12 @@ python scripts/analysis/analyze_trends.py
 
 This section tracks major updates to the codebase structure and conventions.
 
+### 2026-03-08
+- Added "Current Implementation Status" section reflecting foundation-stage state
+- Corrected branch naming convention to match observed pattern (`claude/claude-md-<task-id>-<session-id>`)
+- Confirmed `master` as the main branch name
+- Updated last-updated date
+
 ### 2025-12-06
 - Initial CLAUDE.md creation
 - Established directory structure
@@ -492,6 +513,6 @@ This section tracks major updates to the codebase structure and conventions.
 
 ---
 
-**Last Updated**: 2025-12-06
+**Last Updated**: 2026-03-08
 **Maintained By**: AI Assistants working on this repository
 **Questions?**: Refer to this guide first, then consult project documentation
